@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1774358897502" clover="3.2.0">
+  <project timestamp="1774358897503" name="All files">
+    <metrics statements="22" coveredstatements="19" conditionals="29" coveredconditionals="22" methods="6" coveredmethods="6" elements="57" coveredelements="47" complexity="0" loc="22" ncloc="22" packages="1" files="3" classes="3"/>
+    <file name="cars-data.ts" path="C:\Users\Moi\Desktop\autohub\lib\cars-data.ts">
+      <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <line num="18" count="1" type="stmt"/>
+    </file>
+    <file name="cart-utils.ts" path="C:\Users\Moi\Desktop\autohub\lib\cart-utils.ts">
+      <metrics statements="12" coveredstatements="12" conditionals="13" coveredconditionals="13" methods="4" coveredmethods="4"/>
+      <line num="9" count="4" type="cond" truecount="4" falsecount="0"/>
+      <line num="10" count="2" type="stmt"/>
+      <line num="11" count="3" type="stmt"/>
+      <line num="17" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="18" count="2" type="stmt"/>
+      <line num="22" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="23" count="4" type="stmt"/>
+      <line num="25" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="26" count="2" type="stmt"/>
+      <line num="28" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="29" count="1" type="stmt"/>
+      <line num="31" count="1" type="stmt"/>
+    </file>
+    <file name="order-utils.ts" path="C:\Users\Moi\Desktop\autohub\lib\order-utils.ts">
+      <metrics statements="9" coveredstatements="6" conditionals="16" coveredconditionals="9" methods="2" coveredmethods="2"/>
+      <line num="9" count="2" type="cond" truecount="1" falsecount="1"/>
+      <line num="10" count="2" type="cond" truecount="4" falsecount="0"/>
+      <line num="11" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="12" count="1" type="stmt"/>
+      <line num="16" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="17" count="1" type="cond" truecount="1" falsecount="1"/>
+      <line num="18" count="0" type="cond" truecount="0" falsecount="2"/>
+      <line num="19" count="0" type="cond" truecount="0" falsecount="2"/>
+      <line num="20" count="0" type="stmt"/>
+    </file>
+  </project>
+</coverage>
